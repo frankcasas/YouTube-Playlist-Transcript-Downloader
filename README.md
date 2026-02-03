@@ -39,8 +39,8 @@ sudo apt install ffmpeg
 
 # Usage
 1. Clone the repository
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-cd YOUR_REPO_NAME
+git clone https://github.com/frankcasas/YouTube-Playlist-Transcript-Downloader.git
+cd YouTube-Playlist-Transcript-Downloader
 
 2. Run the script
 python playlist_transcript_downloader.py "https://www.youtube.com/playlist?list=PLAYLIST_ID"
@@ -59,28 +59,28 @@ ALL_TRANSCRIPTS_COMBINED.txt
 This file contains all cleaned transcripts merged together, with headers separating each video.
 
 # Configuration
-Inside playlist_transcripts_clean.py:
-MERGE_ALL = True
+Inside playlist_transcripts_clean.py:  
+MERGE_ALL = True  
 
-Set to:
-True → create ALL_TRANSCRIPTS_COMBINED.txt
-False → only generate per-video .txt files
+Set to:  
+True → create ALL_TRANSCRIPTS_COMBINED.txt  
+False → only generate per-video .txt files  
 
 # Notes & Limitations
-Some videos may not allow subtitle downloads
-Auto-generated captions may contain inaccuracies
-Private, members-only, or region-restricted videos will not work
-YouTube may rate-limit very large playlists
+Some videos may not allow subtitle downloads  
+Auto-generated captions may contain inaccuracies  
+Private, members-only, or region-restricted videos will not work  
+YouTube may rate-limit very large playlists  
 
 # Example Use Cases
-Building datasets for NLP / LLM training
-Creating searchable lecture notes
-Archiving educational content
-Research and content analysis
+Building datasets for NLP / LLM training  
+Creating searchable lecture notes  
+Archiving educational content  
+Research and content analysis  
 
 # License
-MIT License — feel free to use, modify, and distribute.
+MIT License — feel free to use, modify, and distribute.  
 
 # Credits
-yt-dlp
-ffmpeg
+yt-dlp  
+ffmpeg  
