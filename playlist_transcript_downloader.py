@@ -10,7 +10,7 @@ PLAYLIST_URL = sys.argv[1] if len(sys.argv) > 1 else None
 MERGE_ALL = True   # set False if you want separate files only
 
 if not PLAYLIST_URL:
-    print("Usage: python playlist_transcripts_clean.py PLAYLIST_URL")
+    print("Usage: python playlist_transcript_downloader.py PLAYLIST_URL")
     sys.exit(1)
 
 print("Downloading subtitles with yt-dlp...")
